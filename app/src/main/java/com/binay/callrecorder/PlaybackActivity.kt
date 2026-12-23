@@ -21,8 +21,8 @@ class PlaybackActivity : AppCompatActivity() {
 
     private lateinit var fileNameView: TextView
     private lateinit var playButton: Button
-    private lateinit deleteButton: Button
-    private lateinit seekBar: SeekBar
+    private lateinit var deleteButton: Button
+    private lateinit var seekBar: SeekBar
 
     private var progressRunnable: Runnable? = null
 
