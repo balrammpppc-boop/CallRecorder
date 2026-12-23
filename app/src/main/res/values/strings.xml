@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Call Recorder</string>
+    <string name="recordings_title">Recordings</string>
+    <string name="playback_title">Play Recording</string>
+
+    <string name="set_pin_title">Set a PIN to protect your recordings</string>
+    <string name="enter_pin_title">Enter PIN to unlock</string>
+    <string name="set_pin_button">Set PIN</string>
+    <string name="unlock_button">Unlock</string>
+    <string name="pin_hint">Enter PIN (min 4 digits)</string>
+    <string name="confirm_pin_hint">Confirm PIN</string>
+    <string name="pin_too_short">PIN must be at least 4 digits</string>
+    <string name="pin_mismatch">PINs do not match</string>
+    <string name="pin_set_success">PIN set successfully</string>
+    <string name="wrong_pin">Wrong PIN, try again</string>
+
+    <string name="no_recordings">No recordings yet</string>
+    <string name="monitoring_toggle_label">Monitor calls (SIM + WhatsApp/Messenger/Telegram)</string>
+
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="delete">Delete</string>
+
+    <string name="notif_channel_name">Call Recording</string>
+    <string name="notif_monitoring">Watching for calls…</string>
+    <string name="notif_recording">Recording call…</string>
+    <string name="notif_paused">Call active, speaker off (not recording)</string>
+</resources>
